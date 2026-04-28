@@ -1,0 +1,6 @@
+{
+  "name": "NEBULA: Premium Cinematic Experience",
+  "description": "A high-end, scroll-driven 3D landing page with ultra-smooth cinematic transitions and luxury UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["three-js", "gsap", "framer-motion"]
+}
